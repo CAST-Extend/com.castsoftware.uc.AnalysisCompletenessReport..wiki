@@ -1,25 +1,92 @@
 Welcome to the com.castsoftware.uc.AnalysisCompletenessCheck. wiki!
 
+Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
+The extension is published under GNU LGPL v3 open source license
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#AIPcompatibility)
+- [Supported DBMS servers](#SupportedDBMS)
+- [Configuration instructions](#Configuration)
+- [Operation instructions](#Operation)  
+   - [Analysis processing](#Analysis)
+   - [Checks to be performed upon analysis](#Checks)
+- [What results can you expect?](#expect)
+  
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RN)
+
+## **Introduction**
+
+CAST AIP is a complete solution for measuring an application. It becomes very critical to ensure that the application is configured right, and the analysis results are complete. This kit is an effort to ensure that all the configurations are done right, and the analysis results are complete. This is focused on doing the maximum checks in the minimum time as it comes up as a package of results rather than individual doing the individual checks. 
 
 
-**Analysis Completeness Check Report**
-
-This will help us to generate the report for Analysis Completeness checks.
-
-**In what situation should you install this extension?**
-
- This extension should be used when you do the on-boarding. 
+<a name="situation"></a>
+##  In what situation should you install this extension?
+This extension should be used compulsorily for every application which will be scanned through CAST AIP.  
 
 
-**How does it connect/Operate?**
+<a name="AIPcompatibility"></a>
+## CAST AIP compatibility
 
-This is a User Community Extension. Download the extension and install while creating schema,after snapshot excel file will be available in Execute tab in CMS.
+This extension is tested on 8.3.x
 
-**CAST AIP compatibility**
+<a name="SupportedDBMS"></a>
+## Supported DBMS servers
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-This extension is compatible with:
-CAST AIP 8.3.x and above
+| CAST AIP release       | CSS | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |   
 
-**Dependencies with other extensions**
+ 
+<a name="Configuration"></a>
+## Configuration instructions
+Extension should be downloaded and installed as per standard documentation mentioned here :
+https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP
 
-This extension does not have any dependency on any other extension
+<a name="Operation"></a>
+## Operation instructions
+Source preparation and analysis configuration instructions
+FP supported license key to be used
+
+<a name="Analysis"></a>
+### Analysis processing
+The extension will work at application level (after all analyzers)
+
+<a name="Checks"></a>
+###  Checks to be performed upon analysis
+The output will be shown in "execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+
+<a name="expect"></a>
+## What results can you expect?
+
+This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook. Result of each schema will be delegated to each sheet.
+
+**Focus of this Extension is:**
+* Generic Configuration Overview which includes Application name, System name, Version Name and Date, Log Location, Large Storage Area (LISA, LTSA) Location, Delivery Location and Deployment Location.
+* Configuration Overview for Technologies like Java, .Net, Mainframe, C/C++
+* Some Queries which help on Inventory Validation, fetching the list of extensions, Log Validation, DLM Validation, Module Validation, Third Party Code Validation, fetching the runtimes etc. 
+
+<a name="KnownIssues"></a>
+## Known issues
+* none reported. Please report the issues to tooling team
+
+<a name="Limitations"></a>
+## Limitations and potential enhancements
+add any if known enhancement
+
+## Versions
+Version 1.0.0 Release Notes
+
+<a name="RN"></a>
+##  Release Notes
+First public version
+ 
+
+
+
+
+
