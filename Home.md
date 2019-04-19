@@ -55,7 +55,7 @@ FP supported license key to be used
 
 <a name="Analysis"></a>
 ### Analysis processing
-The extension will work at application level (after all analyzers)
+The extension will work after snapshot level (after all analyzers)
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
@@ -91,10 +91,11 @@ add any if known enhancement
 <a name="VR"></a>
 ## Versions
 Version 1.0.2 Added Bat tool file 
+Version 1.0.3] Updated Report name 
 
 <a name="RN"></a>
 ##  Release Notes
-First public version
+Version 1.0.3] Updated Report name 
 
 
  
