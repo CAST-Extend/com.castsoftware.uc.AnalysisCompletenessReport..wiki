@@ -59,7 +59,7 @@ The extension will work after snapshot level (after all analyzers)
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
-The output will be shown in "execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+The output will be shown in "Execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
 
 <a name="expect"></a>
 ## What results can you expect?
@@ -95,7 +95,7 @@ Version 1.0.3] Updated Report name
 
 <a name="RN"></a>
 ##  Release Notes
-Version 1.0.3] Updated Report name 
+Version 1.0.3 Updated Report name 
 
 
  
