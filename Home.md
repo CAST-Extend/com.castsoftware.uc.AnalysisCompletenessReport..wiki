@@ -91,7 +91,7 @@ add any if known enhancement
 <a name="VR"></a>
 ## Versions
 Version 1.0.2 Added Bat tool file 
-Version 1.0.3] Updated Report name 
+
 
 <a name="RN"></a>
 ##  Release Notes
